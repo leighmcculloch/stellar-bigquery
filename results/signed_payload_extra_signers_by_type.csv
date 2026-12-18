@@ -1,0 +1,4 @@
+signer_type,extra_signer_uses,transactions,successful_uses,distinct_source_accounts,distinct_signers,first_seen,last_seen
+P,4670890,2335445,1674328,4576,477844,2026-10-19 16:12:53.000000 UTC,2026-12-18 01:29:57.000000 UTC
+X,63,63,55,56,56,2022-08-12 14:50:54.000000 UTC,2026-12-12 07:58:33.000000 UTC
+G,35,35,26,15,8,2022-07-02 00:42:51.000000 UTC,2026-12-17 19:51:06.000000 UTC
